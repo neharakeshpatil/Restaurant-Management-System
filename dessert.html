@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dessert | The Bay View</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="photo" style="--bg: url('images/home-dessert.jpg')">
+  <header class="site-header">
+    <a class="logo" href="index.html">The Bay View</a>
+    <nav aria-label="Main">
+      <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="drinks.html">Drinks</a></li>
+      <li><a href="appetizer.html">Appetizer</a></li>
+      <li><a href="main.html">Main course</a></li>
+      <li><a href="dessert.html" aria-current="page">Dessert</a></li>
+      <li><a href="parties.html">Parties</a></li>
+      <li><a href="catering.html">Catering</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Dessert</h1>
+    <div class="cards" data-category="dessert"></div>
+    <noscript><p class="card dish">Please turn on JavaScript to see the menu.</p></noscript>
+  </main>
+  <script src="supabase-config.js"></script>
+  <script src="menu-data.js"></script>
+  <script src="menu.js"></script>
+</body>
+</html>

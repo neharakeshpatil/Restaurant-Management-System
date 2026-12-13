@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catering Services | The Bay View</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="photo" style="--bg: url('images/bg-catering.jpg')">
+  <header class="site-header">
+    <a class="logo" href="index.html">The Bay View</a>
+    <nav aria-label="Main">
+      <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="drinks.html">Drinks</a></li>
+      <li><a href="appetizer.html">Appetizer</a></li>
+      <li><a href="main.html">Main course</a></li>
+      <li><a href="dessert.html">Dessert</a></li>
+      <li><a href="parties.html">Parties</a></li>
+      <li><a href="catering.html" aria-current="page">Catering</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Catering Services</h1>
+    <form data-table="catering_requests" class="card booking" id="catering-request">
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" maxlength="80" autocomplete="name" required pattern=".*\S.*" title="Please enter your name">
+      <label for="phone">Phone number</label>
+      <input id="phone" name="phone" type="tel" autocomplete="tel" required pattern="\+?[0-9 ]{7,15}" title="7 to 15 digits">
+      <label for="occasion">Occasion</label>
+      <select id="occasion" name="occasion" required>
+        <option value="">Select an occasion</option>
+        <option>Birthday</option>
+        <option>Anniversary</option>
+        <option>Cocktail Party</option>
+        <option>Retirement</option>
+        <option>Other</option>
+      </select>
+        <fieldset>
+          <legend>Service for</legend>
+          <label><input type="radio" name="guests" value="20" required> 20 people</label>
+          <label><input type="radio" name="guests" value="40" required> 40 people</label>
+          <label><input type="radio" name="guests" value="60" required> 60 people</label>
+          <label><input type="radio" name="guests" value="90" required> 90 people</label>
+          <label><input type="radio" name="guests" value="100+" required> 100+ people</label>
+        </fieldset>
+      <label for="notes">Requests (optional)</label>
+      <textarea maxlength="1000" id="notes" name="notes" rows="3"></textarea>
+      <label for="booking">Date and time</label>
+      <input id="booking" name="booking" type="datetime-local" required>
+      <button class="button" type="submit">Submit</button>
+      <p class="notice" role="status" hidden></p>
+    </form>
+  </main>
+  <script src="supabase-config.js"></script>
+  <script src="booking.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book a Table | The Bay View</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="photo" style="--bg: url('images/bg-table.jpg')">
+  <header class="site-header">
+    <a class="logo" href="index.html">The Bay View</a>
+    <nav aria-label="Main">
+      <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="drinks.html">Drinks</a></li>
+      <li><a href="appetizer.html">Appetizer</a></li>
+      <li><a href="main.html">Main course</a></li>
+      <li><a href="dessert.html">Dessert</a></li>
+      <li><a href="parties.html" aria-current="page">Parties</a></li>
+      <li><a href="catering.html">Catering</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Book a Table</h1>
+    <form data-table="table_bookings" class="card booking" id="table-booking">
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" maxlength="80" autocomplete="name" required pattern=".*\S.*" title="Please enter your name">
+      <label for="phone">Phone number</label>
+      <input id="phone" name="phone" type="tel" autocomplete="tel" required pattern="\+?[0-9 ]{7,15}" title="7 to 15 digits">
+        <fieldset>
+          <legend>Table for</legend>
+          <label><input type="radio" name="guests" value="2" required> 2</label>
+          <label><input type="radio" name="guests" value="3" required> 3</label>
+          <label><input type="radio" name="guests" value="4" required> 4</label>
+          <label><input type="radio" name="guests" value="5" required> 5</label>
+          <label><input type="radio" name="guests" value="6" required> 6</label>
+          <label><input type="radio" name="guests" value="7+" required> More than 6</label>
+        </fieldset>
+      <label for="booking">Date and time</label>
+      <input id="booking" name="booking" type="datetime-local" required>
+      <button class="button" type="submit">Submit</button>
+      <p class="notice" role="status" hidden></p>
+    </form>
+  </main>
+  <script src="supabase-config.js"></script>
+  <script src="booking.js"></script>
+</body>
+</html>
